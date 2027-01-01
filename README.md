@@ -53,7 +53,7 @@ where supported by the model.
 Google Colab
 
 ## Developer
-Ayesha Saif
+Awais Tahir
 
 ## Project Purpose
 Using Artificial Intelligence and Deep Learning
